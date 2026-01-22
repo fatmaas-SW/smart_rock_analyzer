@@ -1,0 +1,8 @@
+name,R,G,B,texture
+mica,200,180,150,smooth
+mica,210,190,160,rough
+sulfur,230,220,50,smooth
+sulfur,240,230,60,rough
+calcite,255,255,255,smooth
+calcite,240,240,240,rough
+
