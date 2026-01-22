@@ -1,0 +1,20 @@
+{
+    "basalt": {
+        "brightness_min": 146,
+        "brightness_max": 154,
+        "edges_min": 53074,
+        "edges_max": 75146
+    },
+    "sulfur": {
+        "brightness_min": 140,
+        "brightness_max": 155,
+        "edges_min": 12185,
+        "edges_max": 65122
+    },
+    "chert": {
+        "brightness_min": 148,
+        "brightness_max": 152,
+        "edges_min": 39662,
+        "edges_max": 140145
+    }
+}
